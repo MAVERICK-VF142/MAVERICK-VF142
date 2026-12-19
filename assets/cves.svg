@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="414" viewBox="0 0 900 414">
+<defs>
+  <pattern id="stripe" width="12" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="10" fill="#8b949e"/><rect x="6" width="6" height="10" fill="#30363d"/>
+  </pattern>
+  <linearGradient id="sweep" x1="0" x2="1">
+    <stop offset="0" stop-color="#00ff9c" stop-opacity="0"/><stop offset=".5" stop-color="#00ff9c" stop-opacity=".12"/>
+    <stop offset="1" stop-color="#00ff9c" stop-opacity="0"/>
+  </linearGradient>
+  <style>
+    text { font-family: 'Courier New', 'Liberation Mono', monospace; }
+    .title { font-size: 20px; font-weight: 700; fill: #00ff9c; letter-spacing: 3px; }
+    .id { font-size: 16px; font-weight: 700; fill: #f0f6fc; }
+    .vuln { font-size: 15px; font-weight: 700; fill: #e6edf3; }
+    .muted { font-size: 12.5px; fill: #8b949e; }
+    .status { font-size: 12.5px; font-weight: 700; letter-spacing: 1px; }
+    .row { opacity: 0; animation: slide .7s cubic-bezier(.2,.8,.2,1) forwards; }
+    @keyframes slide { from { opacity: 0; transform: translateX(-40px); } to { opacity: 1; transform: translateX(0); } }
+    .fillbar { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow 1.4s cubic-bezier(.2,.8,.2,1) forwards; }
+    @keyframes grow { to { transform: scaleX(1); } }
+    .dot { animation: pulse 1.4s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .2; } }
+    .sweep { animation: sweep 5s linear infinite; }
+    @keyframes sweep { from { transform: translateX(-300px); } to { transform: translateX(900px); } }
+    .blink { animation: pulse 1s steps(1) infinite; }
+  </style>
+</defs>
+<rect width="900" height="414" rx="14" fill="#05070a" stroke="#30363d"/>
+<text x="24" y="42" class="title">// HALL_OF_CVEs</text>
+<text x="876" y="42" text-anchor="end" class="muted">5 disclosed · RCE · SSRF · IDOR · BAC · XSS <tspan class="blink" fill="#00ff9c">█</tspan></text>
+
+<g class="row" style="animation-delay:0.30s">
+  <rect x="16" y="70" width="868" height="54" rx="8" fill="#0d1117" stroke="#21262d"/>
+  <rect x="16" y="70" width="4" height="54" rx="2" fill="#ff3b5c"/>
+  <text x="36" y="92" class="id">CVE-2026-82524</text>
+  <text x="36" y="112" class="muted">CWE-434</text>
+  <text x="230" y="92" class="vuln">File Upload → RCE</text>
+  <text x="230" y="112" class="muted">UnoPim &lt; 2.1.5</text>
+  <rect x="520" y="86" width="170" height="10" rx="5" fill="#21262d"/>
+  <rect class="fillbar" style="animation-delay:0.60s" x="520" y="86" width="146.2" height="10" rx="5" fill="#ff3b5c"/>
+  <text x="520" y="114" class="muted">CVSS 4.0 <tspan fill="#ff3b5c" font-weight="700">8.6 HIGH</tspan></text>
+  <rect x="750" y="84" width="114" height="26" rx="13" fill="none" stroke="#00ff9c" opacity=".7"/>
+  <circle class="dot" cx="766" cy="97" r="4" fill="#00ff9c" style="animation-delay:0.0s"/>
+  <text x="778" y="102" class="status" fill="#00ff9c">FIXED</text>
+</g>
+<g class="row" style="animation-delay:0.55s">
+  <rect x="16" y="134" width="868" height="54" rx="8" fill="#0d1117" stroke="#21262d"/>
+  <rect x="16" y="134" width="4" height="54" rx="2" fill="#8b949e"/>
+  <text x="36" y="156" class="id">CVE-2026-83744</text>
+  <text x="36" y="176" class="muted">CWE-918</text>
+  <text x="230" y="156" class="vuln">SSRF in PDF rendering</text>
+  <text x="230" y="176" class="muted">Invoice Ninja ≤ 5.13.26</text>
+  <rect x="520" y="150" width="170" height="10" rx="5" fill="#21262d"/>
+  <rect class="fillbar stripes" style="animation-delay:0.85s" x="520" y="150" width="170.0" height="10" rx="5" fill="url(#stripe)"/>
+  <text x="520" y="178" class="muted">CVSS 4.0 <tspan fill="#8b949e" font-weight="700">— N/A</tspan></text>
+  <rect x="750" y="148" width="114" height="26" rx="13" fill="none" stroke="#58a6ff" opacity=".7"/>
+  <circle class="dot" cx="766" cy="161" r="4" fill="#58a6ff" style="animation-delay:0.2s"/>
+  <text x="778" y="166" class="status" fill="#58a6ff">PUBLISHED</text>
+</g>
+<g class="row" style="animation-delay:0.80s">
+  <rect x="16" y="198" width="868" height="54" rx="8" fill="#0d1117" stroke="#21262d"/>
+  <rect x="16" y="198" width="4" height="54" rx="2" fill="#ffb020"/>
+  <text x="36" y="220" class="id">CVE-2026-83743</text>
+  <text x="36" y="240" class="muted">CWE-285</text>
+  <text x="230" y="220" class="vuln">IDOR in vendor portal</text>
+  <text x="230" y="240" class="muted">Invoice Ninja ≤ 5.13.26</text>
+  <rect x="520" y="214" width="170" height="10" rx="5" fill="#21262d"/>
+  <rect class="fillbar" style="animation-delay:1.10s" x="520" y="214" width="90.1" height="10" rx="5" fill="#ffb020"/>
+  <text x="520" y="242" class="muted">CVSS 4.0 <tspan fill="#ffb020" font-weight="700">5.3 MED</tspan></text>
+  <rect x="750" y="212" width="114" height="26" rx="13" fill="none" stroke="#00ff9c" opacity=".7"/>
+  <circle class="dot" cx="766" cy="225" r="4" fill="#00ff9c" style="animation-delay:0.4s"/>
+  <text x="778" y="230" class="status" fill="#00ff9c">FIXED</text>
+</g>
+<g class="row" style="animation-delay:1.05s">
+  <rect x="16" y="262" width="868" height="54" rx="8" fill="#0d1117" stroke="#21262d"/>
+  <rect x="16" y="262" width="4" height="54" rx="2" fill="#8b949e"/>
+  <text x="36" y="284" class="id">CVE-2026-86285</text>
+  <text x="36" y="304" class="muted">CWE-284</text>
+  <text x="230" y="284" class="vuln">Broken Access Control</text>
+  <text x="230" y="304" class="muted">BookStack 26.05.2</text>
+  <rect x="520" y="278" width="170" height="10" rx="5" fill="#21262d"/>
+  <rect class="fillbar stripes" style="animation-delay:1.35s" x="520" y="278" width="170.0" height="10" rx="5" fill="url(#stripe)"/>
+  <text x="520" y="306" class="muted">CVSS 4.0 <tspan fill="#8b949e" font-weight="700">— N/A</tspan></text>
+  <rect x="750" y="276" width="114" height="26" rx="13" fill="none" stroke="#58a6ff" opacity=".7"/>
+  <circle class="dot" cx="766" cy="289" r="4" fill="#58a6ff" style="animation-delay:0.6s"/>
+  <text x="778" y="294" class="status" fill="#58a6ff">PUBLISHED</text>
+</g>
+<g class="row" style="animation-delay:1.30s">
+  <rect x="16" y="326" width="868" height="54" rx="8" fill="#0d1117" stroke="#21262d"/>
+  <rect x="16" y="326" width="4" height="54" rx="2" fill="#ffb020"/>
+  <text x="36" y="348" class="id">CVE-2026-113712</text>
+  <text x="36" y="368" class="muted">CWE-79</text>
+  <text x="230" y="348" class="vuln">Stored XSS</text>
+  <text x="230" y="368" class="muted">Cachet ≤ 2.4.1</text>
+  <rect x="520" y="342" width="170" height="10" rx="5" fill="#21262d"/>
+  <rect class="fillbar" style="animation-delay:1.60s" x="520" y="342" width="81.6" height="10" rx="5" fill="#ffb020"/>
+  <text x="520" y="370" class="muted">CVSS 4.0 <tspan fill="#ffb020" font-weight="700">4.8 MED</tspan></text>
+  <rect x="750" y="340" width="114" height="26" rx="13" fill="none" stroke="#58a6ff" opacity=".7"/>
+  <circle class="dot" cx="766" cy="353" r="4" fill="#58a6ff" style="animation-delay:0.8s"/>
+  <text x="778" y="358" class="status" fill="#58a6ff">PUBLISHED</text>
+</g>
+<rect class="sweep" x="0" y="70" width="300" height="324" fill="url(#sweep)"/>
+</svg>

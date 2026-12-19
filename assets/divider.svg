@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24">
+<defs>
+  <linearGradient id="g" x1="0" x2="1">
+    <stop offset="0" stop-color="#00ff9c" stop-opacity="0"/><stop offset=".5" stop-color="#00ff9c"/>
+    <stop offset="1" stop-color="#00ff9c" stop-opacity="0"/>
+  </linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="3"/></filter>
+  <style>
+    .pulse { animation: move 3s linear infinite; }
+    @keyframes move { from { transform: translateX(-300px); } to { transform: translateX(1200px); } }
+  </style>
+</defs>
+<rect x="0" y="11" width="1200" height="1.5" fill="#1f3b2d"/>
+<g class="pulse">
+  <rect x="0" y="9" width="300" height="6" fill="url(#g)" filter="url(#glow)"/>
+  <rect x="0" y="11" width="300" height="2" fill="url(#g)"/>
+</g>
+</svg>

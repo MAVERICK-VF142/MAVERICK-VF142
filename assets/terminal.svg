@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="437" viewBox="0 0 900 437">
+<defs><style>
+  text { font-family: 'Courier New', 'Liberation Mono', monospace; font-size: 15px; white-space: pre; }
+  .blink { animation: blink 1s infinite steps(1); }
+  @keyframes blink { 50% { opacity: 0; } }
+  .edge { fill: none; stroke: #00ff9c; stroke-width: 1.5; stroke-dasharray: 60 900; animation: run 5s linear infinite; }
+  @keyframes run { to { stroke-dashoffset: -2674; } }
+  @keyframes k0p { 0%,3.256% { opacity:0; } 3.316%,96% { opacity:1; } 100% { opacity:0; } }
+@keyframes k0 { 0%,4.737% { clip-path: inset(0 100% 0 0); animation-timing-function: steps(6, end); } 6.335%,96% { clip-path: inset(0 0 0 0); opacity:1; } 100% { clip-path: inset(0 0 0 0); opacity:0; } }
+@keyframes k1 { 0%,8.407% { opacity:0; } 8.467%,96% { opacity:1; } 100% { opacity:0; } }
+@keyframes k2p { 0%,7.638% { opacity:0; } 7.697%,96% { opacity:1; } 100% { opacity:0; } }
+@keyframes k2 { 0%,9.118% { clip-path: inset(0 100% 0 0); animation-timing-function: steps(23, end); } 15.246%,96% { clip-path: inset(0 0 0 0); opacity:1; } 100% { clip-path: inset(0 0 0 0); opacity:0; } }
+@keyframes k3 { 0%,17.318% { opacity:0; } 17.377%,96% { opacity:1; } 100% { opacity:0; } }
+@keyframes k4 { 0%,18.028% { opacity:0; } 18.088%,96% { opacity:1; } 100% { opacity:0; } }
+@keyframes k5 { 0%,18.739% { opacity:0; } 18.798%,96% { opacity:1; } 100% { opacity:0; } }
+@keyframes k6p { 0%,17.969% { opacity:0; } 18.028%,96% { opacity:1; } 100% { opacity:0; } }
+@keyframes k6 { 0%,19.449% { clip-path: inset(0 100% 0 0); animation-timing-function: steps(45, end); } 31.439%,96% { clip-path: inset(0 0 0 0); opacity:1; } 100% { clip-path: inset(0 0 0 0); opacity:0; } }
+@keyframes k7 { 0%,33.511% { opacity:0; } 33.570%,96% { opacity:1; } 100% { opacity:0; } }
+@keyframes k8p { 0%,32.741% { opacity:0; } 32.800%,96% { opacity:1; } 100% { opacity:0; } }
+@keyframes k8 { 0%,34.221% { clip-path: inset(0 100% 0 0); animation-timing-function: steps(49, end); } 47.276%,96% { clip-path: inset(0 0 0 0); opacity:1; } 100% { clip-path: inset(0 0 0 0); opacity:0; } }
+@keyframes k9 { 0%,49.349% { opacity:0; } 49.408%,96% { opacity:1; } 100% { opacity:0; } }
+@keyframes k10 { 0%,50.059% { opacity:0; } 50.118%,96% { opacity:1; } 100% { opacity:0; } }
+@keyframes k11 { 0%,50.770% { opacity:0; } 50.829%,96% { opacity:1; } 100% { opacity:0; } }
+@keyframes k12p { 0%,50.000% { opacity:0; } 50.059%,96% { opacity:1; } 100% { opacity:0; } }
+@keyframes k12 { 0%,51.480% { clip-path: inset(0 100% 0 0); animation-timing-function: steps(39, end); } 61.871%,96% { clip-path: inset(0 0 0 0); opacity:1; } 100% { clip-path: inset(0 0 0 0); opacity:0; } }
+@keyframes k13 { 0%,63.943% { opacity:0; } 64.002%,96% { opacity:1; } 100% { opacity:0; } }
+@keyframes k14p { 0%,63.173% { opacity:0; } 63.233%,96% { opacity:1; } 100% { opacity:0; } }
+@keyframes k14 { 0%,64.654% { clip-path: inset(0 100% 0 0); animation-timing-function: steps(36, end); } 74.245%,96% { clip-path: inset(0 0 0 0); opacity:1; } 100% { clip-path: inset(0 0 0 0); opacity:0; } }
+@keyframes kend { 0%,53.227% { opacity:0; } 53.286%,96% { opacity:1; } 100% { opacity:0; } }
+</style></defs>
+<rect width="900" height="437" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect class="edge" x="0.75" y="0.75" width="898.5" height="435.5" rx="12"/>
+<rect width="900" height="36" rx="12" fill="#161b22"/>
+<rect y="24" width="900" height="12" fill="#161b22"/>
+<circle cx="22" cy="18" r="6" fill="#ff5f56"/><circle cx="42" cy="18" r="6" fill="#ffbd2e"/><circle cx="62" cy="18" r="6" fill="#27c93f"/>
+<text x="450.0" y="23" text-anchor="middle" fill="#8b949e" style="font-size:13px">maverick@kali: ~/engagements — zsh</text>
+<text x="24" y="62" style="animation:k0p 16.89s infinite;opacity:0"><tspan fill="#00ff9c" font-weight="700">maverick@kali</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#58a6ff" font-weight="700">~</tspan><tspan fill="#c9d1d9">$ </tspan></text>
+<text x="177.0" y="62" fill="#f0f6fc" style="animation:k0 16.89s infinite;clip-path:inset(0 100% 0 0)">whoami</text>
+<text x="24" y="85" fill="#c9d1d9" style="animation:k1 16.89s infinite;opacity:0">maverick  // pentester · vuln researcher · 5x CVE</text>
+<text x="24" y="108" style="animation:k2p 16.89s infinite;opacity:0"><tspan fill="#00ff9c" font-weight="700">maverick@kali</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#58a6ff" font-weight="700">~</tspan><tspan fill="#c9d1d9">$ </tspan></text>
+<text x="177.0" y="108" fill="#f0f6fc" style="animation:k2 16.89s infinite;clip-path:inset(0 100% 0 0)">nmap -sV -T4 target.lab</text>
+<text x="24" y="131" fill="#8b949e" style="animation:k3 16.89s infinite;opacity:0">22/tcp   open  ssh     OpenSSH 9.6</text>
+<text x="24" y="154" fill="#8b949e" style="animation:k4 16.89s infinite;opacity:0">80/tcp   open  http    nginx 1.25</text>
+<text x="24" y="177" fill="#8b949e" style="animation:k5 16.89s infinite;opacity:0">443/tcp  open  https   nginx 1.25</text>
+<text x="24" y="200" style="animation:k6p 16.89s infinite;opacity:0"><tspan fill="#00ff9c" font-weight="700">maverick@kali</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#58a6ff" font-weight="700">~</tspan><tspan fill="#c9d1d9">$ </tspan></text>
+<text x="177.0" y="200" fill="#f0f6fc" style="animation:k6 16.89s infinite;clip-path:inset(0 100% 0 0)">nuclei -u https://target.lab -s high,critical</text>
+<text x="24" y="223" fill="#ff4d6d" style="animation:k7 16.89s infinite;opacity:0">[file-upload-rce] [critical] https://target.lab/api/upload</text>
+<text x="24" y="246" style="animation:k8p 16.89s infinite;opacity:0"><tspan fill="#00ff9c" font-weight="700">maverick@kali</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#58a6ff" font-weight="700">~</tspan><tspan fill="#c9d1d9">$ </tspan></text>
+<text x="177.0" y="246" fill="#f0f6fc" style="animation:k8 16.89s infinite;clip-path:inset(0 100% 0 0)">python3 exploit.py --target target.lab --mode rce</text>
+<text x="24" y="269" fill="#58a6ff" style="animation:k9 16.89s infinite;opacity:0">[*] uploading payload ...</text>
+<text x="24" y="292" fill="#58a6ff" style="animation:k10 16.89s infinite;opacity:0">[+] payload accepted, triggering ...</text>
+<text x="24" y="315" fill="#00ff9c" style="animation:k11 16.89s infinite;opacity:0">[+] shell popped -&gt; uid=33(www-data)</text>
+<text x="24" y="338" style="animation:k12p 16.89s infinite;opacity:0"><tspan fill="#00ff9c" font-weight="700">maverick@kali</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#58a6ff" font-weight="700">~</tspan><tspan fill="#c9d1d9">$ </tspan></text>
+<text x="177.0" y="338" fill="#f0f6fc" style="animation:k12 16.89s infinite;clip-path:inset(0 100% 0 0)">./report --cvss 4.0 --poc --remediation</text>
+<text x="24" y="361" fill="#00ff9c" style="animation:k13 16.89s infinite;opacity:0">[✓] report.pdf generated · client accepted · 0 revisions</text>
+<text x="24" y="384" style="animation:k14p 16.89s infinite;opacity:0"><tspan fill="#00ff9c" font-weight="700">maverick@kali</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#58a6ff" font-weight="700">~</tspan><tspan fill="#c9d1d9">$ </tspan></text>
+<text x="177.0" y="384" fill="#f0f6fc" style="animation:k14 16.89s infinite;clip-path:inset(0 100% 0 0)">echo 'stay patched. i will find it.'</text>
+<g style="animation:kend 16.89s infinite;opacity:0"><text x="24" y="407"><tspan fill="#00ff9c" font-weight="700">maverick@kali</tspan><tspan fill="#c9d1d9">:</tspan><tspan fill="#58a6ff" font-weight="700">~</tspan><tspan fill="#c9d1d9">$ </tspan></text><rect class="blink" x="177.0" y="392" width="9" height="18" fill="#00ff9c"/></g>
+</svg>

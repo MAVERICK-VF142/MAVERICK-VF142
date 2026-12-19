@@ -1,201 +1,151 @@
-<div align="center">
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0f3b1f,100:00ff9c&height=220&section=header&text=ASHUTOSH%20JENA&fontSize=60&fontColor=00ff9c&fontAlignY=38&desc=Penetration%20Tester%20%E2%80%A2%20Vulnerability%20Researcher%20%E2%80%A2%205%20CVEs&descAlignY=60&descSize=18&animation=fadeIn" width="100%"/>
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:020617,40:001b2e,75:003b57,100:00d9ff&text=MAVERICK-VF142&fontColor=00E5FF&fontSize=55&fontAlignY=38&desc=OFFENSIVE%20SECURITY%20%E2%80%A2%20VULNERABILITY%20RESEARCH%20%E2%80%A2%20VAPT&descAlignY=60&descSize=16&animation=fadeIn"/>
+<p align="center">
+  <a href="https://github.com/MAVERICK-VF142">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=00FF9C&center=true&vCenter=true&width=700&lines=%24+whoami+%E2%86%92+MAVERICK-VF142;Breaking+things+so+you+don't+get+broken.;5+CVEs+%7C+12%2B+vulns+reported+%7C+RCE+%C2%B7+SSRF+%C2%B7+IDOR+%C2%B7+XSS;Web+%26+API+VAPT+%E2%80%A2+Network+Pentesting+%E2%80%A2+PrivEsc;sudo+rm+-rf+%2Fyour-false-sense-of-security" alt="Typing SVG"/>
+  </a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2400&pause=700&color=00E5FF&center=true&vCenter=true&repeat=true&width=900&height=65&lines=%5B%2B%5D+Initializing+MAVERICK-VF142...;%5B%2B%5D+Target%3A+Web+%7C+API+%7C+Infrastructure;%5B%2B%5D+Mode%3A+Offensive+Security;%5B%2B%5D+Hunting+Broken+Trust+Boundaries...;%5B%E2%9C%93%5D+Access+Granted." alt="Typing SVG"/>
-
-<br/>
-
-<a href="https://ashutosh-jena.in">
-<img src="https://img.shields.io/badge/PORTFOLIO-ashutosh--jena.in-00E5FF?style=for-the-badge&logo=firefoxbrowser&logoColor=000000"/>
-</a>
-<a href="https://linkedin.com/in/ashutosh-jena-865046246">
-<img src="https://img.shields.io/badge/LINKEDIN-Ashutosh_Jena-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://profile.hackthebox.com/profile/019c5bc2-3916-728a-b388-372be8cd81a4">
-<img src="https://img.shields.io/badge/HACKTHEBOX-MAVERICK0VF142-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=000000"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=MAVERICK-VF142&label=TARGETS+OBSERVING&color=00d9ff&style=flat-square"/>
-
-</div>
+<p align="center">
+  <a href="https://ashutosh-jena.in"><img src="https://img.shields.io/badge/Website-ashutosh--jena.in-00ff9c?style=for-the-badge&logo=firefoxbrowser&logoColor=black&labelColor=0d1117"/></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117"/></a>
+  <a href="https://app.hackthebox.com/profile/YOUR-HTB-ID"><img src="https://img.shields.io/badge/Hack%20The%20Box-Profile-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black&labelColor=0d1117"/></a>
+  <a href="mailto:ashutosh.jena.mav.1@gmail.com"><img src="https://img.shields.io/badge/Email-Ping%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117"/></a>
+  <img src="https://komarev.com/ghpvc/?username=MAVERICK-VF142&style=for-the-badge&color=00ff9c&label=PROFILE+VIEWS"/>
+</p>
 
 ---
 
-```console
-┌──(visitor㉿github)-[~]
-└─$ whoami
-
-Ashutosh Jena
-Security Researcher • Penetration Tester • Offensive Security Enthusiast
-
-┌──(visitor㉿github)-[~]
-└─$ cat mission.txt
-
-Find what developers missed.
-Understand why it failed.
-Prove the impact.
-Help secure it.
-```
-
-# `01 // OPERATOR PROFILE`
+## `> cat /etc/maverick.conf`
 
 ```yaml
-operator:
-  name: Ashutosh Jena
-  codename: MAVERICK-VF142
-  location: India 🇮🇳
-
-specialization:
-  primary:
-    - Web Application Penetration Testing
-    - API Security Testing
-    - Vulnerability Research
-    - Application Security
-
-  secondary:
-    - Mobile Application Security
-    - Infrastructure Assessment
-    - Security Engineering
-    - Open Source Security Research
-
-current_status:
-  mode: "OFFENSIVE"
-  focus: "Finding vulnerabilities that survive automated scanners."
-  learning: "Advanced Web, API & Exploitation Techniques"
-
-philosophy:
-  - "Understand before exploiting."
-  - "Impact matters more than scanner output."
-  - "Authorization bugs are rarely just an IDOR."
+operator:      Ashutosh Jena
+handle:        MAVERICK-VF142
+role:          Penetration Tester // Security Researcher
+base:          India 🇮🇳
+cves:          5 published  (RCE · SSRF · IDOR · BAC · Stored XSS)
+vulns:         12+ reported across client VAPT + public VDPs
+write_ups:     20+ published
+specialty:     [ Web & API VAPT, Network/Infra Pentesting, Linux & Windows PrivEsc ]
+methodology:   OWASP Top 10 · OWASP API Top 10 · WSTG · CVSS v4.0 / v3.1
+currently:     building Exploit Ledger 🛠️  +  hunting bugs in open source 🐛
+motto:         "If it takes input, it takes a payload."
 ```
 
 ---
 
-# `02 // RESEARCH LOG`
+## 🩸 Hall of CVEs
 
 <div align="center">
 
-### ⚠️ PUBLICLY DISCLOSED SECURITY RESEARCH
+| 🆔 CVE | 💥 Vulnerability | 🎯 Target | ⚠️ CVSS v4.0 | 🧾 Status |
+|:---:|:---|:---|:---:|:---:|
+| [**CVE-2026-82524**](https://nvd.nist.gov/vuln/detail/CVE-2026-82524) | File Upload → **RCE** (CWE-434) | UnoPim < 2.1.5 | ![](https://img.shields.io/badge/8.6-HIGH-ff3b3b?style=flat-square) | ✅ Fixed 2.1.5 |
+| [**CVE-2026-83744**](https://nvd.nist.gov/vuln/detail/CVE-2026-83744) | **SSRF** in PDF rendering (CWE-918) | Invoice Ninja ≤ 5.13.26 | ![](https://img.shields.io/badge/—-PENDING-555?style=flat-square) | 📢 Published |
+| [**CVE-2026-83743**](https://nvd.nist.gov/vuln/detail/CVE-2026-83743) | **IDOR** in vendor portal (CWE-285) | Invoice Ninja ≤ 5.13.26 | ![](https://img.shields.io/badge/5.3-MEDIUM-ffb000?style=flat-square) | ✅ Fixed 5.13.27 |
+| [**CVE-2026-86285**](https://nvd.nist.gov/vuln/detail/CVE-2026-86285) | **Broken Access Control** (CWE-284) | BookStack 26.05.2 | ![](https://img.shields.io/badge/—-PENDING-555?style=flat-square) | 📢 Published |
+| [**CVE-2026-113712**](https://nvd.nist.gov/vuln/detail/CVE-2026-113712) | **Stored XSS** in incident form (CWE-79) | Cachet ≤ 2.4.1 | ![](https://img.shields.io/badge/4.8-MEDIUM-ffb000?style=flat-square) | 📢 Published |
+
+<sub>All reported with PoC write-ups via official VDP / <code>security.txt</code> channels and acknowledged by maintainers.</sub>
 
 </div>
 
-| ID | Target | Vulnerability | Impact |
-|:---|:---|:---|:---|
-| **CVE-2026-83743** | Invoice Ninja | Broken Access Control / IDOR | Unauthorized resource access |
-| **CVE-2026-83744** | Invoice Ninja | Server-Side Request Forgery | Server-side request abuse |
-| **CVE-2026-82524** | UnoPIM | Unrestricted File Upload | **Remote Code Execution** |
-| **GHSA-x397-5hrv-j9m9** | Cachet | Stored Cross-Site Scripting | Persistent client-side execution |
+---
 
-<div align="center">
+## 🧨 Arsenal
 
-[![CVE](https://img.shields.io/badge/CVE-2026--83743-FF1744?style=for-the-badge&logo=cve&logoColor=white)](https://nvd.nist.gov/vuln/detail/CVE-2026-83743)
-[![CVE](https://img.shields.io/badge/CVE-2026--83744-FF1744?style=for-the-badge&logo=cve&logoColor=white)](https://nvd.nist.gov/vuln/detail/CVE-2026-83744)
-[![CVE](https://img.shields.io/badge/CVE-2026--82524-FF1744?style=for-the-badge&logo=cve&logoColor=white)](https://nvd.nist.gov/vuln/detail/CVE-2026-82524)
+<details open>
+<summary><b>⚔️ Offensive Tooling</b></summary>
+<br/>
+<p>
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=gnu&logoColor=white"/>
+  <img src="https://img.shields.io/badge/sqlmap-B22222?style=for-the-badge&logo=databricks&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nuclei-5C4EE5?style=for-the-badge&logo=target&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Gobuster-00ADD8?style=for-the-badge&logo=go&logoColor=white"/>
+  <img src="https://img.shields.io/badge/cURL-073551?style=for-the-badge&logo=curl&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hack%20The%20Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00"/>
+</p>
+</details>
 
-</div>
+<details open>
+<summary><b>🧬 Code & Infra</b></summary>
+<br/>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+</p>
+</details>
 
-```text
-┌─────────────────────────────────────────────────────────────┐
-│                    RESEARCH METHODOLOGY                     │
-├─────────────────────────────────────────────────────────────┤
-│                                                             │
-│   Recon ──► Map Trust ──► Attack ──► Verify ──► Impact     │
-│                                       │                     │
-│                                       ▼                     │
-│                                  Reproduce                  │
-│                                       │                     │
-│                                       ▼                     │
-│                                   Report                    │
-│                                       │                     │
-│                                       ▼                     │
-│                                    Retest                   │
-│                                                             │
-└─────────────────────────────────────────────────────────────┘
+<details open>
+<summary><b>🎯 Attack Surface I Live In</b></summary>
+<br/>
+
+```diff
++ Web & API VAPT                      + Authentication & Access Control
++ Network & Infrastructure Pentesting + Business-Logic Abuse
++ Linux & Windows Privilege Escalation+ Recon & Enumeration
++ OWASP Top 10 / API Top 10           + CVSS v4.0 / v3.1 Scoring & Reporting
 ```
-
-> **I don't collect vulnerabilities. I study why trust boundaries fail.**
-
-📡 Research notes, technical write-ups and disclosures:  
-**[ashutosh-jena.in](https://ashutosh-jena.in)**
+</details>
 
 ---
 
-# `03 // ATTACK SURFACE`
+## 🕵️ Mission Log
 
-```text
-                           ┌──────────────┐
-                           │    TARGET    │
-                           └──────┬───────┘
-                                  │
-                 ┌────────────────┼────────────────┐
-                 │                │                │
-                 ▼                ▼                ▼
-          ┌────────────┐   ┌────────────┐   ┌────────────┐
-          │  WEB APP   │   │    API     │   │   MOBILE   │
-          └─────┬──────┘   └─────┬──────┘   └─────┬──────┘
-                │                │                │
-        ┌───────┼───────┐        │        ┌───────┼───────┐
-        ▼       ▼       ▼        ▼        ▼       ▼       ▼
-      AUTH    ACCESS   INPUT    BOLA    STORAGE  APIs    RE
-              CONTROL           AUTH
-        │       │       │        │        │       │       │
-        └───────┴───────┴────────┴────────┴───────┴───────┘
-                                  │
-                                  ▼
-                       ┌────────────────────┐
-                       │    ATTACK PATH     │
-                       └─────────┬──────────┘
-                                 │
-                                 ▼
-                          IMPACT ANALYSIS
+```console
+[2026-01 → 2026-03]  VAPT Intern @ Tytova Technologies          (remote)
+  ├─ 💀 Account Takeover via broken authentication              CVSS 8.5+
+  ├─ 💀 OTP bypass in password-reset flow                       CVSS 8.5+
+  ├─ 💀 Rate-limit bypass on login endpoints                    CVSS 8.5+
+  └─ 📄 PoC reports w/ CVSS + remediation → accepted, zero revisions
+
+[2024-05 → 2024-07]  Research Intern @ NIT Puducherry, Karaikal
+  └─ 🎥 360° video multi-object tracking w/ hardware acceleration
+
+[2023-01 → 2024-01]  Technical Writer @ GeeksforGeeks           (remote)
+  └─ ✍️  15+ cybersecurity & networking articles, peer reviewer
 ```
 
 ---
 
-# `04 // VULNERABILITY CLASSES`
+## 🚀 Featured Builds
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 Web
+### 📒 [Exploit Ledger](https://github.com/MAVERICK-VF142)
+> Open-source, multi-tenant **VAPT workspace** — scope → assets → findings → evidence → retest → PDF report.
 
-```diff
-+ Broken Access Control
-+ Authentication Bypass
-+ IDOR
-+ SSRF
-+ SQL Injection
-+ Cross-Site Scripting
-+ CSRF
-+ SSTI
-+ XXE
-+ File Upload Attacks
-+ Path Traversal
-+ Command Injection
-+ Business Logic Abuse
-```
+- 🧮 CVSS v4.0 / v3.1 calculator + CWE tagging
+- 📚 OWASP WSTG · API Top 10 · MASVS test libraries
+- 🔐 RBAC, MFA, audit trails, GitHub Issues sync
+- 🤖 AI finding assistant (Claude / GPT / Gemini) with human review
+
+`FastAPI` `React` `TypeScript` `PostgreSQL` `Docker`
 
 </td>
 <td width="50%" valign="top">
 
-### 🔌 API
+### 🪪 [Protocol](https://github.com/MAVERICK-VF142)
+> A **cybersecurity identity platform** — your CVEs, PoCs and research, consolidated into one verifiable professional profile.
 
-```diff
-+ BOLA
-+ Broken Authentication
-+ Object Property Authorization
-+ Mass Assignment
-+ JWT Weaknesses
-+ Rate Limit Abuse
-+ Excessive Data Exposure
-+ API Enumeration
-+ Business Logic Abuse
-+ Improper Inventory Management
-```
+- 🧾 Verified CVE & PoC portfolio
+- 🔗 One link for your whole research footprint
+- 🧑‍💻 Built for security practitioners, by one
 
 </td>
 </tr>
@@ -203,251 +153,51 @@ philosophy:
 
 ---
 
-# `05 // ARSENAL`
+## 📊 Telemetry
 
-<div align="center">
-
-### `WEB / API`
-
-![Burp Suite](https://img.shields.io/badge/BURP_SUITE-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Postman](https://img.shields.io/badge/POSTMAN-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![SQLmap](https://img.shields.io/badge/SQLMAP-B30000?style=for-the-badge)
-![ffuf](https://img.shields.io/badge/FFUF-111827?style=for-the-badge)
-![Gobuster](https://img.shields.io/badge/GOBUSTER-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-
-### `RECON / NETWORK`
-
-![Nmap](https://img.shields.io/badge/NMAP-005F9E?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/WIRESHARK-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![tcpdump](https://img.shields.io/badge/TCPDUMP-111827?style=for-the-badge&logo=linux&logoColor=white)
-![Netcat](https://img.shields.io/badge/NETCAT-00FF41?style=for-the-badge&logo=gnu-bash&logoColor=black)
-
-### `EXPLOITATION`
-
-![Metasploit](https://img.shields.io/badge/METASPLOIT-2596CD?style=for-the-badge)
-![Hydra](https://img.shields.io/badge/HYDRA-8B4513?style=for-the-badge)
-![Hashcat](https://img.shields.io/badge/HASHCAT-FF6600?style=for-the-badge)
-![John](https://img.shields.io/badge/JOHN_THE_RIPPER-111111?style=for-the-badge)
-
-### `ANDROID`
-
-![ADB](https://img.shields.io/badge/ADB-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![JADX](https://img.shields.io/badge/JADX-111827?style=for-the-badge&logo=android&logoColor=white)
-![MobSF](https://img.shields.io/badge/MOBSF-00A98F?style=for-the-badge)
-![APKTool](https://img.shields.io/badge/APKTOOL-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-
-### `ENVIRONMENT`
-
-![Kali](https://img.shields.io/badge/KALI_LINUX-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Linux](https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-</div>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MAVERICK-VF142&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9&count_private=true"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MAVERICK-VF142&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ff9c&text_color=c9d1d9"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MAVERICK-VF142&theme=radical&hide_border=true&background=0d1117&ring=00ff9c&fire=ff3b3b&currStreakLabel=00ff9c" />
+</p>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MAVERICK-VF142&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff&area=true&hide_border=true" />
+</p>
 
 ---
 
-# `06 // CURRENT OPERATION`
+## 🎓 Creds
 
-<div align="center">
-
-## ⚡ EXPLOITLEDGER
-
-### Pentest Engagement & Vulnerability Management Platform
-
-[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-ExploitLedger-00E5FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/MAVERICK-VF142/ExploitLedger)
-
-</div>
-
-```text
-┌──────────────────────────────── EXPLOITLEDGER ────────────────────────────────┐
-│                                                                              │
-│                             ┌────────────┐                                   │
-│                             │ ENGAGEMENT │                                   │
-│                             └─────┬──────┘                                   │
-│                                   │                                          │
-│          ┌────────────────────────┼──────────────────────────┐               │
-│          │                        │                          │               │
-│          ▼                        ▼                          ▼               │
-│      ┌────────┐              ┌──────────┐               ┌────────┐           │
-│      │ ASSETS │              │ COVERAGE │               │ TEAM   │           │
-│      └───┬────┘              └────┬─────┘               └────────┘           │
-│          │                        │                                          │
-│          ▼                        ▼                                          │
-│     ENDPOINT MAP          OWASP WSTG / API                                  │
-│          │                        │                                          │
-│          └───────────────┬────────┘                                          │
-│                          ▼                                                   │
-│                     ┌──────────┐                                             │
-│                     │ FINDINGS │                                             │
-│                     └────┬─────┘                                             │
-│                          │                                                   │
-│               ┌──────────┼───────────┐                                       │
-│               ▼          ▼           ▼                                       │
-│             CVSS       EVIDENCE    CWE                                      │
-│               │          │           │                                       │
-│               └──────────┼───────────┘                                       │
-│                          ▼                                                   │
-│                       RETEST                                                 │
-│                          │                                                   │
-│                          ▼                                                   │
-│                       REPORT                                                 │
-│                                                                              │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
-
-### Built around the pentester workflow
-
-`SCOPING` → `MAPPING` → `TESTING` → `FINDING` → `EVIDENCE` → `RETEST` → `REPORT`
-
-**Core capabilities**
-
-- Multi-tenant organizations
-- Engagement management
-- Asset & endpoint mapping
-- OWASP WSTG methodology coverage
-- OWASP API Security methodology
-- CVSS & CWE tracking
-- Evidence vault
-- Retest workflows
-- Developer remediation portal
-- Client portal
-- Security report generation
-- AI-assisted finding workflows
+<p>
+  <img src="https://img.shields.io/badge/B.Tech-CSE%20%C2%B7%20SUIIT%20Burla%20(2021--25)-0d1117?style=for-the-badge&logo=bookstack&logoColor=00ff9c"/>
+  <img src="https://img.shields.io/badge/Microsoft-Azure%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/IBM-Cybersecurity%20Analyst-052FAD?style=for-the-badge&logo=ibm&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Red%20Hat-RHEL%20Fundamentals-EE0000?style=for-the-badge&logo=redhat&logoColor=white"/>
+  <img src="https://img.shields.io/badge/API%20Security-Fundamentals-00ff9c?style=for-the-badge&logo=letsencrypt&logoColor=black"/>
+</p>
 
 ---
 
-# `07 // LAB NETWORK`
+## 🐍 Eating My Contributions
 
-<div align="center">
-
-<a href="https://profile.hackthebox.com/profile/019c5bc2-3916-728a-b388-372be8cd81a4">
-<img src="https://www.hackthebox.com/badge/image/019c5bc2-3916-728a-b388-372be8cd81a4"/>
-</a>
-
-<br/><br/>
-
-[![HTB](https://img.shields.io/badge/HACK_THE_BOX-OPERATIONS-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://profile.hackthebox.com/profile/019c5bc2-3916-728a-b388-372be8cd81a4)
-
-[![THM](https://img.shields.io/badge/TRYHACKME-LABS-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/MAVERICKVF142)
-
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MAVERICK-VF142/MAVERICK-VF142/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MAVERICK-VF142/MAVERICK-VF142/output/github-snake.svg" />
+    <img alt="snake" src="https://raw.githubusercontent.com/MAVERICK-VF142/MAVERICK-VF142/output/github-snake-dark.svg" />
+  </picture>
+</p>
 
 ---
 
-# `08 // BUILD STACK`
+<p align="center">
+  <b>🔓 Got a target in scope? Found a bug you want a second pair of eyes on? My inbox is open — no payload required.</b>
+</p>
 
-I use development knowledge as an offensive-security advantage.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=500&lines=%5B*%5D+Connection+closed+by+remote+host.;%5B%2B%5D+Thanks+for+stopping+by+%F0%9F%91%BE" />
+</p>
 
-Understanding how software is built makes it easier to understand how it breaks.
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/REACT-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FASTAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-F05032?style=flat-square&logo=git&logoColor=white)
-
-</div>
-
----
-
-# `09 // GITHUB INTELLIGENCE`
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=MAVERICK-VF142&show_icons=true&theme=transparent&hide_border=true&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MAVERICK-VF142&layout=compact&theme=transparent&hide_border=true&title_color=00E5FF&text_color=C9D1D9"/>
-
-<br/>
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=MAVERICK-VF142&theme=transparent&hide_border=true&stroke=00E5FF&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF"/>
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=MAVERICK-VF142&theme=algolia&no-frame=true&no-bg=true&column=6&margin-w=10&margin-h=10"/>
-
-</div>
-
----
-
-# `10 // CREDENTIALS`
-
-<details>
-
-<summary><b>🏅 Expand security certifications & badges</b></summary>
-
-<br/>
-
-| Certification / Badge | Issuer |
-|---|---|
-| Introduction to Cybersecurity | IBM |
-| Cybersecurity Tools & Cyber Attacks | IBM |
-| Penetration Testing & Incident Response | IBM |
-| Cyber Threat Intelligence | IBM |
-| Network Security & Database Vulnerabilities | IBM |
-| IT Fundamentals Specialization | IBM |
-
-</details>
-
----
-
-# `11 // COMMS`
-
-<div align="center">
-
-### `ESTABLISH CONNECTION`
-
-<br/>
-
-[![Website](https://img.shields.io/badge/WWW-ASHUTOSH--JENA.IN-00E5FF?style=for-the-badge&logo=firefoxbrowser&logoColor=000000)](https://ashutosh-jena.in)
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ashutosh-jena-865046246)
-
-[![GitHub](https://img.shields.io/badge/GITHUB-MAVERICK--VF142-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MAVERICK-VF142)
-
-[![Email](https://img.shields.io/badge/EMAIL-OPEN_CHANNEL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashutosh.jena.mav.1@gmail.com)
-
-[![YouTube](https://img.shields.io/badge/YOUTUBE-SecureIT_Maverick-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@secureit-maverick)
-
-</div>
-
----
-
-<div align="center">
-
-```text
-┌──(maverick㉿kali)-[~/research]
-└─$ ./next_target.sh
-
-[*] Enumerating attack surface...
-[*] Questioning assumptions...
-[*] Following the data...
-[*] Breaking trust boundaries...
-[+] Interesting behavior detected.
-
-root@maverick:~# _
-```
-
-### `RECON → UNDERSTAND → EXPLOIT → PROVE → REMEDIATE`
-
-<br/>
-
-> ### **The quieter you become, the more you are able to hear.**
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3500&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&lines=Security+isn't+a+product.+It's+a+process.;Never+trust+the+client.;Authorization+is+a+backend+decision.;Every+assumption+is+an+attack+surface." />
-
-<br/>
-
-`[ EOF // MAVERICK-VF142 ]`
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00E5FF,40:003B57,75:001B2E,100:020617"/>
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,50:0f3b1f,100:000000&height=120&section=footer" width="100%"/>
